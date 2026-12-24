@@ -1,0 +1,18 @@
+name = "classroom50-proxy"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+preview_urls = false
+
+# Nothing is persisted. Live logs (wrangler tail, or the dashboard) still work.
+[observability]
+enabled = false
+
+[vars]
+# Exact origins, comma-separated: scheme + host (+ port), no path or trailing slash.
+ALLOWED_ORIGINS = "https://classroom50-moro.pages.dev"
+# Public identifier of the GitHub OAuth App.
+GITHUB_CLIENT_ID = "Ov23liub4DWQC9bGpLOl"
+
+# GITHUB_CLIENT_SECRET is a Cloudflare secret, never a value in this file:
+#   npx wrangler secret put GITHUB_CLIENT_SECRET

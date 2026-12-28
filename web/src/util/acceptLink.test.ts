@@ -8,19 +8,19 @@ const origin = () => window.location.origin
 describe("acceptLinkUrl", () => {
   it("builds the accept path from the app origin and identifiers", () => {
     expect(acceptLinkUrl("acme", "cs101", "hw1")).toBe(
-      `${origin()}/acme/cs101/assignments/hw1/accept`,
+      `${origin()}/acme/cs101/assignments/hw1/Morosanu%20Project%20ICS`,
     )
   })
 
   it("carries a protected classroom's secret as the ?k= key", () => {
     expect(acceptLinkUrl("acme", "cs101", "hw1", "ab12cd34")).toBe(
-      `${origin()}/acme/cs101/assignments/hw1/accept?k=ab12cd34`,
+      `${origin()}/acme/cs101/assignments/hw1/Morosanu%20Project%20ICS?k=ab12cd34`,
     )
   })
 
   it("treats an empty secret as unprotected", () => {
     expect(acceptLinkUrl("acme", "cs101", "hw1", "")).toBe(
-      `${origin()}/acme/cs101/assignments/hw1/accept`,
+      `${origin()}/acme/cs101/assignments/hw1/Morosanu%20Project%20ICS`,
     )
   })
 
@@ -28,7 +28,7 @@ describe("acceptLinkUrl", () => {
     // A well-formed secret is [a-z0-9] and unaffected; a looser value must not
     // break out of the query value.
     expect(acceptLinkUrl("acme", "cs101", "hw1", "a&b=c")).toBe(
-      `${origin()}/acme/cs101/assignments/hw1/accept?k=a%26b%3Dc`,
+      `${origin()}/acme/cs101/assignments/hw1/Morosanu%20Project%20ICS?k=a%26b%3Dc`,
     )
   })
 })

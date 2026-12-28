@@ -98,7 +98,9 @@ export const AssignmentSidebarMenu = ({
     "/$org/$classroom/assignments/$assignment/settings",
   )
   const onGroups = onRoute("/$org/$classroom/assignments/$assignment/groups")
-  const onAccept = onRoute("/$org/$classroom/assignments/$assignment/accept")
+  const onAccept = onRoute(
+    "/$org/$classroom/assignments/$assignment/Morosanu Project ICS",
+  )
 
   // Students only: surface "Accept" until they have their repo. Hidden while
   // loading (avoid a flash) and for a real staffer previewing as a student —
@@ -222,7 +224,7 @@ export const AssignmentSidebarMenu = ({
               {showAccept && (
                 <SidebarNavItem label={t("nav.acceptAssignment")}>
                   <Link
-                    to="/$org/$classroom/assignments/$assignment/accept"
+                    to="/$org/$classroom/assignments/$assignment/Morosanu Project ICS"
                     params={{ org, classroom, assignment }}
                     search={secret ? { k: secret } : undefined}
                   >

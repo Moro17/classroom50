@@ -328,7 +328,7 @@ const SubmissionBody = ({
                 acceptLink: (
                   <Link
                     className="underline"
-                    to="/$org/$classroom/assignments/$assignment/accept"
+                    to="/$org/$classroom/assignments/$assignment/Morosanu Project ICS"
                     params={{ org, classroom, assignment }}
                     search={secret ? { k: secret } : undefined}
                   />

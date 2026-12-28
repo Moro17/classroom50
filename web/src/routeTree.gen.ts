@@ -34,6 +34,7 @@ import { Route as AuthedOrgClassroomSettingsIndexRouteImport } from './routes/_a
 import { Route as AuthedOrgClassesNewIndexRouteImport } from './routes/_authed/$org/classes/new/index'
 import { Route as AuthedOrgClassroomAssignmentsAssignmentIndexRouteImport } from './routes/_authed/$org/$classroom/assignments/$assignment/index'
 import { Route as AuthedOrgClassroomAssignmentsNewIndexRouteImport } from './routes/_authed/$org/$classroom/assignments/new/index'
+import { Route as AuthedOrgClassroomAssignmentsAssignmentMorosanuProjectICSIndexRouteImport } from './routes/_authed/$org/$classroom/assignments/$assignment/Morosanu Project ICS/index'
 import { Route as AuthedOrgClassroomAssignmentsAssignmentAcceptIndexRouteImport } from './routes/_authed/$org/$classroom/assignments/$assignment/accept/index'
 import { Route as AuthedOrgClassroomAssignmentsAssignmentGroupsIndexRouteImport } from './routes/_authed/$org/$classroom/assignments/$assignment/groups/index'
 import { Route as AuthedOrgClassroomAssignmentsAssignmentSettingsIndexRouteImport } from './routes/_authed/$org/$classroom/assignments/$assignment/settings/index'
@@ -171,6 +172,14 @@ const AuthedOrgClassroomAssignmentsNewIndexRoute =
     path: '/assignments/new/',
     getParentRoute: () => AuthedOrgClassroomRouteRoute,
   } as any)
+const AuthedOrgClassroomAssignmentsAssignmentMorosanuProjectICSIndexRoute =
+  AuthedOrgClassroomAssignmentsAssignmentMorosanuProjectICSIndexRouteImport.update(
+    {
+      id: '/assignments/$assignment/Morosanu Project ICS/',
+      path: '/assignments/$assignment/Morosanu Project ICS/',
+      getParentRoute: () => AuthedOrgClassroomRouteRoute,
+    } as any,
+  )
 const AuthedOrgClassroomAssignmentsAssignmentAcceptIndexRoute =
   AuthedOrgClassroomAssignmentsAssignmentAcceptIndexRouteImport.update({
     id: '/assignments/$assignment/accept/',
@@ -227,6 +236,7 @@ export interface FileRoutesByFullPath {
   '/$org/classes/new/': typeof AuthedOrgClassesNewIndexRoute
   '/$org/$classroom/assignments/$assignment/': typeof AuthedOrgClassroomAssignmentsAssignmentIndexRoute
   '/$org/$classroom/assignments/new/': typeof AuthedOrgClassroomAssignmentsNewIndexRoute
+  '/$org/$classroom/assignments/$assignment/Morosanu Project ICS/': typeof AuthedOrgClassroomAssignmentsAssignmentMorosanuProjectICSIndexRoute
   '/$org/$classroom/assignments/$assignment/accept/': typeof AuthedOrgClassroomAssignmentsAssignmentAcceptIndexRoute
   '/$org/$classroom/assignments/$assignment/groups/': typeof AuthedOrgClassroomAssignmentsAssignmentGroupsIndexRoute
   '/$org/$classroom/assignments/$assignment/settings/': typeof AuthedOrgClassroomAssignmentsAssignmentSettingsIndexRoute
@@ -256,6 +266,7 @@ export interface FileRoutesByTo {
   '/$org/classes/new': typeof AuthedOrgClassesNewIndexRoute
   '/$org/$classroom/assignments/$assignment': typeof AuthedOrgClassroomAssignmentsAssignmentIndexRoute
   '/$org/$classroom/assignments/new': typeof AuthedOrgClassroomAssignmentsNewIndexRoute
+  '/$org/$classroom/assignments/$assignment/Morosanu Project ICS': typeof AuthedOrgClassroomAssignmentsAssignmentMorosanuProjectICSIndexRoute
   '/$org/$classroom/assignments/$assignment/accept': typeof AuthedOrgClassroomAssignmentsAssignmentAcceptIndexRoute
   '/$org/$classroom/assignments/$assignment/groups': typeof AuthedOrgClassroomAssignmentsAssignmentGroupsIndexRoute
   '/$org/$classroom/assignments/$assignment/settings': typeof AuthedOrgClassroomAssignmentsAssignmentSettingsIndexRoute
@@ -289,6 +300,7 @@ export interface FileRoutesById {
   '/_authed/$org/classes/new/': typeof AuthedOrgClassesNewIndexRoute
   '/_authed/$org/$classroom/assignments/$assignment/': typeof AuthedOrgClassroomAssignmentsAssignmentIndexRoute
   '/_authed/$org/$classroom/assignments/new/': typeof AuthedOrgClassroomAssignmentsNewIndexRoute
+  '/_authed/$org/$classroom/assignments/$assignment/Morosanu Project ICS/': typeof AuthedOrgClassroomAssignmentsAssignmentMorosanuProjectICSIndexRoute
   '/_authed/$org/$classroom/assignments/$assignment/accept/': typeof AuthedOrgClassroomAssignmentsAssignmentAcceptIndexRoute
   '/_authed/$org/$classroom/assignments/$assignment/groups/': typeof AuthedOrgClassroomAssignmentsAssignmentGroupsIndexRoute
   '/_authed/$org/$classroom/assignments/$assignment/settings/': typeof AuthedOrgClassroomAssignmentsAssignmentSettingsIndexRoute
@@ -322,6 +334,7 @@ export interface FileRouteTypes {
     | '/$org/classes/new/'
     | '/$org/$classroom/assignments/$assignment/'
     | '/$org/$classroom/assignments/new/'
+    | '/$org/$classroom/assignments/$assignment/Morosanu Project ICS/'
     | '/$org/$classroom/assignments/$assignment/accept/'
     | '/$org/$classroom/assignments/$assignment/groups/'
     | '/$org/$classroom/assignments/$assignment/settings/'
@@ -351,6 +364,7 @@ export interface FileRouteTypes {
     | '/$org/classes/new'
     | '/$org/$classroom/assignments/$assignment'
     | '/$org/$classroom/assignments/new'
+    | '/$org/$classroom/assignments/$assignment/Morosanu Project ICS'
     | '/$org/$classroom/assignments/$assignment/accept'
     | '/$org/$classroom/assignments/$assignment/groups'
     | '/$org/$classroom/assignments/$assignment/settings'
@@ -383,6 +397,7 @@ export interface FileRouteTypes {
     | '/_authed/$org/classes/new/'
     | '/_authed/$org/$classroom/assignments/$assignment/'
     | '/_authed/$org/$classroom/assignments/new/'
+    | '/_authed/$org/$classroom/assignments/$assignment/Morosanu Project ICS/'
     | '/_authed/$org/$classroom/assignments/$assignment/accept/'
     | '/_authed/$org/$classroom/assignments/$assignment/groups/'
     | '/_authed/$org/$classroom/assignments/$assignment/settings/'
@@ -576,6 +591,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthedOrgClassroomAssignmentsNewIndexRouteImport
       parentRoute: typeof AuthedOrgClassroomRouteRoute
     }
+    '/_authed/$org/$classroom/assignments/$assignment/Morosanu Project ICS/': {
+      id: '/_authed/$org/$classroom/assignments/$assignment/Morosanu Project ICS/'
+      path: '/assignments/$assignment/Morosanu Project ICS'
+      fullPath: '/$org/$classroom/assignments/$assignment/Morosanu Project ICS/'
+      preLoaderRoute: typeof AuthedOrgClassroomAssignmentsAssignmentMorosanuProjectICSIndexRouteImport
+      parentRoute: typeof AuthedOrgClassroomRouteRoute
+    }
     '/_authed/$org/$classroom/assignments/$assignment/accept/': {
       id: '/_authed/$org/$classroom/assignments/$assignment/accept/'
       path: '/assignments/$assignment/accept'
@@ -622,6 +644,7 @@ interface AuthedOrgClassroomRouteRouteChildren {
   AuthedOrgClassroomSettingsIndexRoute: typeof AuthedOrgClassroomSettingsIndexRoute
   AuthedOrgClassroomAssignmentsAssignmentIndexRoute: typeof AuthedOrgClassroomAssignmentsAssignmentIndexRoute
   AuthedOrgClassroomAssignmentsNewIndexRoute: typeof AuthedOrgClassroomAssignmentsNewIndexRoute
+  AuthedOrgClassroomAssignmentsAssignmentMorosanuProjectICSIndexRoute: typeof AuthedOrgClassroomAssignmentsAssignmentMorosanuProjectICSIndexRoute
   AuthedOrgClassroomAssignmentsAssignmentAcceptIndexRoute: typeof AuthedOrgClassroomAssignmentsAssignmentAcceptIndexRoute
   AuthedOrgClassroomAssignmentsAssignmentGroupsIndexRoute: typeof AuthedOrgClassroomAssignmentsAssignmentGroupsIndexRoute
   AuthedOrgClassroomAssignmentsAssignmentSettingsIndexRoute: typeof AuthedOrgClassroomAssignmentsAssignmentSettingsIndexRoute
@@ -641,6 +664,8 @@ const AuthedOrgClassroomRouteRouteChildren: AuthedOrgClassroomRouteRouteChildren
       AuthedOrgClassroomAssignmentsAssignmentIndexRoute,
     AuthedOrgClassroomAssignmentsNewIndexRoute:
       AuthedOrgClassroomAssignmentsNewIndexRoute,
+    AuthedOrgClassroomAssignmentsAssignmentMorosanuProjectICSIndexRoute:
+      AuthedOrgClassroomAssignmentsAssignmentMorosanuProjectICSIndexRoute,
     AuthedOrgClassroomAssignmentsAssignmentAcceptIndexRoute:
       AuthedOrgClassroomAssignmentsAssignmentAcceptIndexRoute,
     AuthedOrgClassroomAssignmentsAssignmentGroupsIndexRoute:

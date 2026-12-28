@@ -88,7 +88,7 @@ function AssignmentCta({
   }
   return (
     <RouterButton
-      to="/$org/$classroom/assignments/$assignment/accept"
+      to="/$org/$classroom/assignments/$assignment/Morosanu Project ICS"
       params={{ org, classroom, assignment: assignment.slug }}
       search={secret ? { k: secret } : undefined}
       variant="primary"
@@ -169,7 +169,7 @@ function AssignmentRow({
         params: { org, classroom, assignment: assignment.slug },
       } as const)
     : ({
-        to: "/$org/$classroom/assignments/$assignment/accept",
+        to: "/$org/$classroom/assignments/$assignment/Morosanu Project ICS",
         params: { org, classroom, assignment: assignment.slug },
         search: secret ? { k: secret } : undefined,
       } as const)

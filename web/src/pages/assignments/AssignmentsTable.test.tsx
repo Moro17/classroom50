@@ -790,7 +790,7 @@ describe("AssignmentsTable copy accept link", () => {
   const writeText = vi.fn<(text: string) => Promise<void>>()
   const COPY_ARIA = "assignments.table.copyLinkAria"
   const acceptLink = (query = "") =>
-    `${window.location.origin}/acme/cs101/assignments/hw1/accept${query}`
+    `${window.location.origin}/acme/cs101/assignments/hw1/Morosanu%20Project%20ICS${query}`
 
   // One author-tier row; each test overrides only the prop it exercises.
   const renderRow = (over: Record<string, unknown> = {}) =>
